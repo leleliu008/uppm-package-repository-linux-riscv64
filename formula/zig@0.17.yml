@@ -1,6 +1,6 @@
 summary: A general-purpose programming language and toolchain for maintaining robust, optimal and reusable software
 webpage: https://ziglang.org/
-bin-url: https://ziglang.org/download/0.17.0/zig-riscv64-linux-0.17.0.tar.xz
-bin-sha: 18ff032ac6cecf746a84259f6463264f13160ff88bc3b80722ce06f9479b82ed
-version: 0.17.0
+bin-url: https://ziglang.org/download/0.17.1/zig-riscv64-linux-0.17.1.tar.xz
+bin-sha: b31a3fd8b42b614cb68f93f18aab11c1721336654a9c8dd389ff7bab3a6827dc
+version: 0.17.1
 unpackd: bin
